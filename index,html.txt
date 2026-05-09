@@ -1,0 +1,190 @@
+{
+    margin0;
+    padding0;
+    box-sizingborder-box;
+    font-family'Poppins',sans-serif;
+}
+
+body{
+    background#f5f9ff;
+    color#222;
+    transition0.4s;
+}
+
+.dark-mode{
+    background#121212;
+    colorwhite;
+}
+
+.navbar{
+    displayflex;
+    justify-contentspace-between;
+    align-itemscenter;
+    padding15px 8%;
+    background#003366;
+    positionsticky;
+    top0;
+    z-index1000;
+}
+
+.logo h2{
+    color#fff;
+}
+
+.nav-links{
+    displayflex;
+    list-stylenone;
+}
+
+.nav-links li{
+    margin-left20px;
+}
+
+.nav-links a{
+    text-decorationnone;
+    colorwhite;
+    transition0.3s;
+}
+
+.nav-links ahover{
+    colorgold;
+}
+
+.hero{
+    height100vh;
+    background
+    linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('..assetsimagesschool.jpg');
+
+    background-sizecover;
+    background-positioncenter;
+
+    displayflex;
+    justify-contentcenter;
+    align-itemscenter;
+    text-aligncenter;
+    colorwhite;
+}
+
+.hero h1{
+    font-size60px;
+}
+
+.hero h3{
+    colorgold;
+    margin10px 0;
+}
+
+.btn{
+    displayinline-block;
+    margin-top20px;
+    padding12px 30px;
+    backgroundgold;
+    color#000;
+    border-radius30px;
+    text-decorationnone;
+    transition0.3s;
+}
+
+.btnhover{
+    transformtranslateY(-5px);
+}
+
+.section{
+    padding80px 10%;
+    text-aligncenter;
+}
+
+.card-container{
+    displaygrid;
+    grid-template-columnsrepeat(auto-fit,minmax(250px,1fr));
+    gap25px;
+    margin-top40px;
+}
+
+.card{
+    backgroundwhite;
+    border-radius15px;
+    overflowhidden;
+    box-shadow0 5px 15px rgba(0,0,0,0.2);
+    transition0.3s;
+}
+
+.cardhover{
+    transformtranslateY(-10px);
+}
+
+.card img{
+    width100%;
+    height220px;
+    object-fitcover;
+}
+
+.counter-section{
+    displayflex;
+    justify-contentcenter;
+    gap40px;
+    padding60px;
+    background#003366;
+    colorwhite;
+}
+
+.counter-box h2{
+    font-size50px;
+    colorgold;
+}
+
+footer{
+    background#002244;
+    colorwhite;
+    text-aligncenter;
+    padding30px;
+}
+
+.social-icons a{
+    colorwhite;
+    margin0 10px;
+    font-size22px;
+}
+
+#topBtn{
+    positionfixed;
+    bottom30px;
+    right30px;
+    backgroundgold;
+    bordernone;
+    padding15px;
+    border-radius50%;
+    displaynone;
+    cursorpointer;
+}
+
+#loader{
+    positionfixed;
+    width100%;
+    height100%;
+    backgroundwhite;
+    z-index9999;
+}
+
+@media(max-width768px){
+
+    .navbar{
+        flex-directioncolumn;
+    }
+
+    .nav-links{
+        flex-directioncolumn;
+        margin-top15px;
+    }
+
+    .hero h1{
+        font-size40px;
+    }
+
+    .counter-section{
+        flex-directioncolumn;
+        text-aligncenter;
+    }
+}
